@@ -1,0 +1,18 @@
+[gd_scene format=3 uid="uid://d2te8qh58vfx1"]
+
+[ext_resource type="Material" uid="uid://k0cvkyoggky3" path="res://materials/celestial.tres" id="1_o5qli"]
+
+[sub_resource type="Sky" id="Sky_0wfyh"]
+sky_material = ExtResource("1_o5qli")
+
+[sub_resource type="Environment" id="Environment_sugp2"]
+background_mode = 2
+sky = SubResource("Sky_0wfyh")
+
+[node name="Node3D" type="Node3D" unique_id=1218518077]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=605559581]
+environment = SubResource("Environment_sugp2")
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=821539844]
+transform = Transform3D(1, 0, 0, 0, 0.9100772, -0.4144387, 0, 0.4144387, 0.9100772, 0, 0, 0)

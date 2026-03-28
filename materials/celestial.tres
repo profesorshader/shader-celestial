@@ -1,0 +1,16 @@
+[gd_resource type="ShaderMaterial" format=3 uid="uid://k0cvkyoggky3"]
+
+[ext_resource type="Shader" uid="uid://dt3r0nrjjlspn" path="res://shaders/celestial.gdshader" id="1_kouff"]
+[ext_resource type="Texture2D" uid="uid://cglfprdx76p3j" path="res://textures/clouds.png" id="2_6p0n7"]
+
+[resource]
+shader = ExtResource("1_kouff")
+shader_parameter/sky_texture = ExtResource("2_6p0n7")
+shader_parameter/power = 0.5
+shader_parameter/scale = 0.5
+shader_parameter/speed = 0.1
+shader_parameter/density = 0.1
+shader_parameter/sky_color_a = Color(0.5, 0.8, 1, 1)
+shader_parameter/sky_color_b = Color(0.3, 0.5, 1, 1)
+shader_parameter/ground_color_a = Color(1, 0.8, 0.5, 1)
+shader_parameter/ground_color_b = Color(1, 0.5, 0.3, 1)
