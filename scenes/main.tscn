@@ -16,3 +16,6 @@ environment = SubResource("Environment_sugp2")
 
 [node name="Camera3D" type="Camera3D" parent="." unique_id=821539844]
 transform = Transform3D(1, 0, 0, 0, 0.9100772, -0.4144387, 0, 0.4144387, 0.9100772, 0, 0, 0)
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="." unique_id=1717920402]
+transform = Transform3D(4.870497e-07, 0.80944276, 0.58719873, -0.6824998, -0.42917496, 0.59161043, 0.73088574, -0.40076333, 0.55244446, 0, 0, 0)

@@ -1,3 +1,4 @@
+// This is the most basic one, use celestial_improved_c insead for a more advanced sky
 shader_type sky;
 
 uniform sampler2D sky_texture;
