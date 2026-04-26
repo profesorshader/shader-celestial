@@ -2,6 +2,8 @@
 
 This repo contains some very simple sky shaders.
 
-# Video Explicativo (Spanish)
+# Video Tutorials (in Spanish)
 
 [![Ver video](https://img.youtube.com/vi/lO5Nm6M2jb4/0.jpg)](https://www.youtube.com/watch?v=lO5Nm6M2jb4)
+
+[![Ver video](https://img.youtube.com/vi/U-3pvEp5YLs/0.jpg)](https://www.youtube.com/watch?v=U-3pvEp5YLs)
